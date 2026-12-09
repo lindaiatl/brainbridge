@@ -217,3 +217,8 @@ MindCadence 帮助人们通过可信的科学、有温度的写作和富有同�
 - 简报制作工具 11/21 起自动给期刊页加分享标签，并生成 og/newsletter-issue-NN.jpg（publish_issue.py 会一起复制）。
 - **本期起通过 MailerLite 群发**（第 2 期也已发过）：邮件活动 "Newsletter Vol.1 No.3 · 2026-12-01"，双语自定义 HTML（插图 + 三栏摘要 + “阅读本期 / 下载 PDF”按钮），定时 12/1 美东 8:30，发给 "MindCadence Newsletter" 组。
   欢迎邮件（自动化 "Simple welcome email"）11/21 删掉了三个空社交图标、页脚改为双语订阅说明；现为代码格式，不能再用拖拽编辑器改。
+
+## 2026-12-08 文章发布日期（站长定）
+- 所有文章页作者下一行（.byline-sub）开头加发布日期：`<time class="byline-date" datetime="YYYY-MM-DD">November 10, 2026</time> · 7 min read · …`；中文 `2026 年 11 月 10 日 · 约 7 分钟 · …`。
+- 旧文章只知道月份的，只写月份（August 2026 / 2026 年 8 月，datetime="2026-08"）；已知具体日期的四篇写到日（bachelor-three-graces 10/28、feelings-memory 11/10、autumn-day 11/20、dream-crossroads 11/25）。
+- **以后每篇新文章发布时都要写上具体发布日期**（是发布日，不是上传日）。
