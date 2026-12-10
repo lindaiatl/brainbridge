@@ -235,3 +235,6 @@ MindCadence 帮助人们通过可信的科学、有温度的写作和富有同�
 - 中文："如果这篇文章让你想起了自己的故事，欢迎写信告诉我。"；英文："What did this bring to mind for you? I’d love to hear from you."
 - 浏览器朗读要跳过这一段（朗读脚本里 querySelectorAll 加上 .letter-invite）。
 - 这是代替评论区的尝试，先试一段时间。
+- 2026-12-10：“欢迎来信”下面加了**留言框**（站长要求，读者不必用自己的邮箱）：form.letter-form 提交到 Formspree（同首页联系表单 xojggagy，免费版每月共 50 条），
+  栏目：留言（必填）、称呼和邮箱（选填）；隐藏字段 _subject“来信 · 文章标题 / Letter · Title”、article（页面名）、_gotcha 防机器人；页面底部脚本用 fetch 提交并在页内显示结果。
+  朗读跳过 .letter-form。styles.css 有 .letter-form 样式。新文章用 Claude 的 add_letter_form.py 加（先有 p.letter-invite）。原 mailto 链接保留。
