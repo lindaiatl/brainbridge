@@ -76,6 +76,7 @@
       <p>If someone like this is in your life, you don’t need to do anything grand. Invite her to lunch. Give her a call and let her talk. Run to the pharmacy for her, or sit with her husband for an afternoon so she can get out for a walk. Don’t rush to give advice, and you don’t always need to ask about the illness, because sometimes what she needs most is simply a stretch of time when she doesn’t have to be a “caregiver,” and can just be herself.</p>
       <p>If you are a caregiver yourself, please remember that going out to see a friend isn’t slacking off, and it isn’t selfish. Taking care of yourself is how you’ll be able to walk beside him longer.</p>
       <p>In a little while, I’ll invite Ruth to lunch again.</p>
+      <p class="letter-invite">What did this bring to mind for you? I’d love to hear from you.<br><a href="mailto:contact@mindcadence.org">contact@mindcadence.org</a></p>
     </div>
   </article>
 
@@ -221,7 +222,7 @@
         return;
       }
       var text = body.cloneNode(true);
-      var refs = text.querySelectorAll('.references-block, sup');
+      var refs = text.querySelectorAll('.references-block, sup, .letter-invite');
       for (var i = 0; i < refs.length; i++) refs[i].parentNode.removeChild(refs[i]);
       var sentences = text.innerText
         .replace(/\s+/g, ' ')

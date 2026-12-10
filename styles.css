@@ -664,6 +664,18 @@ textarea.input-plain {
   font: italic var(--fw-regular) 15px/1.6 var(--font-body);
   color: var(--ink-500);
 }
+/* 文末"欢迎来信"（2026-12-09，从 12/10《一顿午饭》开始每篇文章加） */
+.article-body p.letter-invite {
+  margin-top: 6px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line-cool);
+  font: italic var(--fw-regular) 17px/1.7 var(--font-body);
+  color: var(--ink-600);
+}
+.article-body p.letter-invite a {
+  color: var(--color-accent);
+  font-style: normal;
+}
 .article-body h2 {
   margin: 8px 0 0;
   font: var(--fw-semibold) 28px/1.25 var(--font-display);
