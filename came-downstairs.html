@@ -86,6 +86,19 @@
       <p>Our brains have so much to remember every day, and they are always sorting, filing and making room. If they stall now and then, and you turn around and forget something, it’s like a busy person briefly losing the thread of a conversation. It’s no big deal. Let’s be a little gentle with our brains, and a little gentle with ourselves.</p>
       <p>Stay attentive, but there’s no need to be alarmed.</p>
       <p class="letter-invite">What did this bring to mind for you? We’d love to hear from you.<br><a href="mailto:contact@mindcadence.org">contact@mindcadence.org</a></p>
+      <form class="letter-form" action="https://formspree.io/f/xojggagy" method="POST" data-ok="Thank you for writing. Your letter has been received." data-error="Sorry, it didn’t go through. Please try again, or email contact@mindcadence.org.">
+        <input type="hidden" name="_subject" value="Letter · Forgot Why You Came Downstairs?">
+        <input type="hidden" name="article" value="came-downstairs.html (EN)">
+        <input type="text" name="_gotcha" class="letter-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <textarea class="input-plain" name="message" rows="5" required placeholder="Write your letter here" aria-label="Write your letter here"></textarea>
+        <div class="letter-form-row">
+          <input class="input-plain" type="text" name="name" placeholder="Your name (optional)" aria-label="Your name (optional)">
+          <input class="input-plain" type="email" name="email" placeholder="Your email (optional)" aria-label="Your email (optional)">
+        </div>
+        <p class="letter-form-note">Your letter goes only to MindCadence and won’t appear on this page. Leave your email if you’d like a reply.</p>
+        <button type="submit" class="btn btn-outline">Send</button>
+        <p class="letter-form-status" role="status" aria-live="polite"></p>
+      </form>
 
       <div class="references-block">
         <h2>References &amp; Further Reading</h2>
@@ -241,7 +254,7 @@
         return;
       }
       var text = body.cloneNode(true);
-      var refs = text.querySelectorAll('.references-block, sup, .letter-invite');
+      var refs = text.querySelectorAll('.references-block, sup, .letter-invite, .letter-form');
       for (var i = 0; i < refs.length; i++) refs[i].parentNode.removeChild(refs[i]);
       var sentences = text.innerText
         .replace(/\s+/g, ' ')
@@ -255,5 +268,28 @@
   })();
 </script>
 
+  <script>
+    // 文末留言框：用 Formspree 提交，页面内显示结果
+    (function () {
+      var f = document.querySelector('.letter-form');
+      if (!f) return;
+      var st = f.querySelector('.letter-form-status');
+      var btn = f.querySelector('button[type="submit"]');
+      f.addEventListener('submit', function (e) {
+        e.preventDefault();
+        btn.disabled = true;
+        st.textContent = '';
+        fetch(f.action, { method: 'POST', body: new FormData(f), headers: { 'Accept': 'application/json' } })
+          .then(function (r) {
+            if (!r.ok) throw new Error('send failed');
+            f.reset();
+            f.classList.add('is-sent');
+            st.textContent = f.getAttribute('data-ok');
+          })
+          .catch(function () { st.textContent = f.getAttribute('data-error'); })
+          .then(function () { btn.disabled = false; });
+      });
+    })();
+  </script>
 </body>
 </html>

@@ -75,6 +75,19 @@
       <p>如果你自己就是看护者，也请记得出门见朋友，不是偷懒，也不是自私。照顾好自己，你才能陪他走得更久。</p>
       <p>过一阵吧，我会再约露丝吃顿饭。</p>
       <p class="letter-invite">如果这篇文章让你想起了自己的故事，欢迎写信告诉我。<br><a href="mailto:contact@mindcadence.org">contact@mindcadence.org</a></p>
+      <form class="letter-form" action="https://formspree.io/f/xojggagy" method="POST" data-ok="谢谢你的来信，已经收到了。" data-error="抱歉，没有发送成功。请再试一次，或直接写信到 contact@mindcadence.org。">
+        <input type="hidden" name="_subject" value="来信 · 一顿午饭">
+        <input type="hidden" name="article" value="simple-lunch.html (中文)">
+        <input type="text" name="_gotcha" class="letter-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <textarea class="input-plain" name="message" rows="5" required placeholder="在这里写下你的来信" aria-label="在这里写下你的来信"></textarea>
+        <div class="letter-form-row">
+          <input class="input-plain" type="text" name="name" placeholder="你的称呼（选填）" aria-label="你的称呼（选填）">
+          <input class="input-plain" type="email" name="email" placeholder="你的邮箱（选填）" aria-label="你的邮箱（选填）">
+        </div>
+        <p class="letter-form-note">来信只会寄到脑韵，不会公开显示在网页上。如果希望收到回复，请留下邮箱。</p>
+        <button type="submit" class="btn btn-outline">发送</button>
+        <p class="letter-form-status" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </article>
 
@@ -220,7 +233,7 @@
         return;
       }
       var text = body.cloneNode(true);
-      var refs = text.querySelectorAll('.references-block, sup, .letter-invite');
+      var refs = text.querySelectorAll('.references-block, sup, .letter-invite, .letter-form');
       for (var i = 0; i < refs.length; i++) refs[i].parentNode.removeChild(refs[i]);
       var sentences = text.innerText
         .replace(/\s+/g, ' ')
@@ -234,5 +247,28 @@
   })();
 </script>
 
+  <script>
+    // 文末留言框：用 Formspree 提交，页面内显示结果
+    (function () {
+      var f = document.querySelector('.letter-form');
+      if (!f) return;
+      var st = f.querySelector('.letter-form-status');
+      var btn = f.querySelector('button[type="submit"]');
+      f.addEventListener('submit', function (e) {
+        e.preventDefault();
+        btn.disabled = true;
+        st.textContent = '';
+        fetch(f.action, { method: 'POST', body: new FormData(f), headers: { 'Accept': 'application/json' } })
+          .then(function (r) {
+            if (!r.ok) throw new Error('send failed');
+            f.reset();
+            f.classList.add('is-sent');
+            st.textContent = f.getAttribute('data-ok');
+          })
+          .catch(function () { st.textContent = f.getAttribute('data-error'); })
+          .then(function () { btn.disabled = false; });
+      });
+    })();
+  </script>
 </body>
 </html>

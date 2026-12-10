@@ -235,6 +235,7 @@ MindCadence 帮助人们通过可信的科学、有温度的写作和富有同�
 - 中文："如果这篇文章让你想起了自己的故事，欢迎写信告诉我。"；英文："What did this bring to mind for you? I’d love to hear from you."
 - 浏览器朗读要跳过这一段（朗读脚本里 querySelectorAll 加上 .letter-invite）。
 - 这是代替评论区的尝试，先试一段时间。
+<<<<<<< HEAD
 
 ## 2026-12-07 大脑健康栏目第二篇（12/20 发布，在 came-downstairs 分支上）
 - came-downstairs.html / zh/came-downstairs.html（Forgot Why You Came Downstairs? / 转身就忘，要紧吗？；署名“脑韵团队”/ The MindCadence Team；舌尖现象、Radvansky 2011 门口效应、NIA 与阿尔茨海默病协会的平常健忘 vs 值得留意的信号）。
@@ -243,3 +244,8 @@ MindCadence 帮助人们通过可信的科学、有温度的写作和富有同�
 - 新建大脑健康目录页 brain-health-articles.html / zh/brain-health-articles.html；首页“Brain Health and Aging / 大脑健康与衰老”卡片和 brain-health.html 的返回链接都指向它；articles.html（中英文）在 brain-health 卡片后加了卡片。
 - 分支建在 simple-lunch 之上。首页“最近更新”和音乐清单**留到上线那天再加**（避免和 12/15 简报冲突）：上线时先合并 simple-lunch（如还没合），再合并 came-downstairs，然后运行 whats_new.py（日期 2026-12-20，类型 Brain health / 大脑健康）。
 - 署名“脑韵团队”的文章，邀请语用“我们”：中文“……欢迎写信告诉我们。”，英文 “… We’d love to hear from you.”（came-downstairs 已加，放在正文最后、参考文献之前）。
+=======
+- 2026-12-10：“欢迎来信”下面加了**留言框**（站长要求，读者不必用自己的邮箱）：form.letter-form 提交到 Formspree（同首页联系表单 xojggagy，免费版每月共 50 条），
+  栏目：留言（必填）、称呼和邮箱（选填）；隐藏字段 _subject“来信 · 文章标题 / Letter · Title”、article（页面名）、_gotcha 防机器人；页面底部脚本用 fetch 提交并在页内显示结果。
+  朗读跳过 .letter-form。styles.css 有 .letter-form 样式。新文章用 Claude 的 add_letter_form.py 加（先有 p.letter-invite）。原 mailto 链接保留。
+>>>>>>> letter-form
