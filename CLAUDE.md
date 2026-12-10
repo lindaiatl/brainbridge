@@ -222,3 +222,9 @@ MindCadence 帮助人们通过可信的科学、有温度的写作和富有同�
 - 所有文章页作者下一行（.byline-sub）开头加发布日期：`<time class="byline-date" datetime="YYYY-MM-DD">November 10, 2026</time> · 7 min read · …`；中文 `2026 年 11 月 10 日 · 约 7 分钟 · …`。
 - 旧文章只知道月份的，只写月份（August 2026 / 2026 年 8 月，datetime="2026-08"）；已知具体日期的四篇写到日（bachelor-three-graces 10/28、feelings-memory 11/10、autumn-day 11/20、dream-crossroads 11/25）。
 - **以后每篇新文章发布时都要写上具体发布日期**（是发布日，不是上传日）。
+## 2026-12-01 看护者栏目第四篇（12/10 发布，在 simple-lunch 分支上）
+- simple-lunch.html / zh/simple-lunch.html（A Simple Lunch / 一顿午饭，副题“照顾人的人，也需要被照顾”；Lindai 随笔，英文署名 Lindai，中文不署名）。
+  站长先讲真实经历、Claude 整理成文（新写法：少报告味、多人情味）。朋友用化名“露丝 / Ruth”，不写城市；病情只写到“先以为是阿尔茨海默病，后来确诊帕金森、吃药后好转”。
+  配图 simple-lunch.jpg（水彩，车站雨棚下的老人，AI 生成，头图下注明）；分享配图 og/simple-lunch.jpg；音乐 simple-lunch.mp3（denis-pavlov "Cinematic Christmas Piano, Strings & Bells"，Pixabay 424394，调到约 -20 LUFS）；朗读用浏览器。
+  已加入 caregivers-articles 目录（04）、articles.html 卡片（中英文）、首页"最近更新"（2026-12-10）；相关文章换上 give-my-time 和 feelings-memory。
+  上线：12/9 晚把 simple-lunch 分支合并进 main 并 push（main 若有新提交先检查冲突）。
