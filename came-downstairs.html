@@ -85,6 +85,7 @@
       <p>That name you couldn’t recall came back on its own later, at some unrelated moment. And the thing downstairs, you got that too.</p>
       <p>Our brains have so much to remember every day, and they are always sorting, filing and making room. If they stall now and then, and you turn around and forget something, it’s like a busy person briefly losing the thread of a conversation. It’s no big deal. Let’s be a little gentle with our brains, and a little gentle with ourselves.</p>
       <p>Stay attentive, but there’s no need to be alarmed.</p>
+      <p class="letter-invite">What did this bring to mind for you? We’d love to hear from you.<br><a href="mailto:contact@mindcadence.org">contact@mindcadence.org</a></p>
 
       <div class="references-block">
         <h2>References &amp; Further Reading</h2>
@@ -240,7 +241,7 @@
         return;
       }
       var text = body.cloneNode(true);
-      var refs = text.querySelectorAll('.references-block, sup');
+      var refs = text.querySelectorAll('.references-block, sup, .letter-invite');
       for (var i = 0; i < refs.length; i++) refs[i].parentNode.removeChild(refs[i]);
       var sentences = text.innerText
         .replace(/\s+/g, ' ')

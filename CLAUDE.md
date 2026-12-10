@@ -228,6 +228,13 @@ MindCadence 帮助人们通过可信的科学、有温度的写作和富有同�
   配图 simple-lunch.jpg（水彩，车站雨棚下的老人，AI 生成，头图下注明）；分享配图 og/simple-lunch.jpg；音乐 simple-lunch.mp3（denis-pavlov "Cinematic Christmas Piano, Strings & Bells"，Pixabay 424394，调到约 -20 LUFS）；朗读用浏览器。
   已加入 caregivers-articles 目录（04）、articles.html 卡片（中英文）、首页"最近更新"（2026-12-10）；相关文章换上 give-my-time 和 feelings-memory。
   上线：12/9 晚把 simple-lunch 分支合并进 main 并 push（main 若有新提交先检查冲突）。
+- 2026-12-08：资讯简报第 1 卷第 4 期（心灵与人文，2026-12-15，「餐桌旁，留一个位子」/ "A Seat at the Table"）站长确认，草稿在 Claude outputs/newsletter/drafts/issue-04/，12/14 晚用 publish_issue.py 放进网站。
+
+## 2026-12-09 文末"欢迎来信"（站长定，从 12/10《一顿午饭》开始，每篇新文章都加）
+- 正文最后一段后加 `<p class="letter-invite">…<br><a href="mailto:contact@mindcadence.org">contact@mindcadence.org</a></p>`（styles.css 有样式：上方细线、斜体小字）。
+- 中文："如果这篇文章让你想起了自己的故事，欢迎写信告诉我。"；英文："What did this bring to mind for you? I’d love to hear from you."
+- 浏览器朗读要跳过这一段（朗读脚本里 querySelectorAll 加上 .letter-invite）。
+- 这是代替评论区的尝试，先试一段时间。
 
 ## 2026-12-07 大脑健康栏目第二篇（12/20 发布，在 came-downstairs 分支上）
 - came-downstairs.html / zh/came-downstairs.html（Forgot Why You Came Downstairs? / 转身就忘，要紧吗？；署名“脑韵团队”/ The MindCadence Team；舌尖现象、Radvansky 2011 门口效应、NIA 与阿尔茨海默病协会的平常健忘 vs 值得留意的信号）。
@@ -235,3 +242,4 @@ MindCadence 帮助人们通过可信的科学、有温度的写作和富有同�
   音乐 came-downstairs.mp3（music_for_creators《Summer Ocean Waves》，Pixabay 334012，调到约 -20 LUFS）；朗读用浏览器。
 - 新建大脑健康目录页 brain-health-articles.html / zh/brain-health-articles.html；首页“Brain Health and Aging / 大脑健康与衰老”卡片和 brain-health.html 的返回链接都指向它；articles.html（中英文）在 brain-health 卡片后加了卡片。
 - 分支建在 simple-lunch 之上。首页“最近更新”和音乐清单**留到上线那天再加**（避免和 12/15 简报冲突）：上线时先合并 simple-lunch（如还没合），再合并 came-downstairs，然后运行 whats_new.py（日期 2026-12-20，类型 Brain health / 大脑健康）。
+- 署名“脑韵团队”的文章，邀请语用“我们”：中文“……欢迎写信告诉我们。”，英文 “… We’d love to hear from you.”（came-downstairs 已加，放在正文最后、参考文献之前）。

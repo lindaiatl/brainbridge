@@ -85,6 +85,7 @@
       <p>那个想不起来的名字，后来在一个不相干的时刻，自己回来了；楼下那样东西，也拿到了。</p>
       <p>我们的大脑每天要记住那么多事，又要不停地整理、归档、腾出地方，它偶尔卡一下，转个身忘了一件事，就像一个忙碌的人，一时没接上话，不是大问题。我们对它宽容一点，也对自己宽容一点。</p>
       <p>留心，但不必惊慌。</p>
+      <p class="letter-invite">如果这篇文章让你想起了自己的故事，欢迎写信告诉我们。<br><a href="mailto:contact@mindcadence.org">contact@mindcadence.org</a></p>
 
       <div class="references-block">
         <h2>参考文献与延伸阅读</h2>
@@ -240,7 +241,7 @@
         return;
       }
       var text = body.cloneNode(true);
-      var refs = text.querySelectorAll('.references-block, sup');
+      var refs = text.querySelectorAll('.references-block, sup, .letter-invite');
       for (var i = 0; i < refs.length; i++) refs[i].parentNode.removeChild(refs[i]);
       var sentences = text.innerText
         .replace(/\s+/g, ' ')
