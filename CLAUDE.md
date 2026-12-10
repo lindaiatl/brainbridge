@@ -238,3 +238,4 @@ MindCadence 帮助人们通过可信的科学、有温度的写作和富有同�
 - 2026-12-10：“欢迎来信”下面加了**留言框**（站长要求，读者不必用自己的邮箱）：form.letter-form 提交到 Formspree（同首页联系表单 xojggagy，免费版每月共 50 条），
   栏目：留言（必填）、称呼和邮箱（选填）；隐藏字段 _subject“来信 · 文章标题 / Letter · Title”、article（页面名）、_gotcha 防机器人；页面底部脚本用 fetch 提交并在页内显示结果。
   朗读跳过 .letter-form。styles.css 有 .letter-form 样式。新文章用 Claude 的 add_letter_form.py 加（先有 p.letter-invite）。原 mailto 链接保留。
+- 2026-12-10 测试通过（站长手机发送，contact@mindcadence.org 收到）。站长定：**文末只保留留言框**，邀请语下面不再放邮箱链接（p.letter-invite 只有一句话）。
