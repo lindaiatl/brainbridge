@@ -676,6 +676,17 @@ textarea.input-plain {
   color: var(--color-accent);
   font-style: normal;
 }
+/* 文末留言框（2026-12-10，接在"欢迎来信"后面，Formspree） */
+.letter-form { display: flex; flex-direction: column; gap: 12px; margin-top: 4px; }
+.letter-form .input-plain { width: 100%; box-sizing: border-box; font-size: 16px; }
+.letter-form-row { display: flex; gap: 12px; }
+.letter-form-row .input-plain { flex: 1; min-width: 0; }
+@media (max-width: 560px) { .letter-form-row { flex-direction: column; } }
+.letter-form .letter-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.article-body .letter-form p.letter-form-note { margin: 0; font-family: var(--font-body); font-size: 14px; line-height: 1.6; color: var(--ink-500); }
+.letter-form .btn { align-self: flex-start; }
+.article-body .letter-form p.letter-form-status { margin: 0; font-family: var(--font-body); font-size: 15px; color: var(--color-accent); min-height: 1em; }
+.letter-form.is-sent .btn { display: none; }
 .article-body h2 {
   margin: 8px 0 0;
   font: var(--fw-semibold) 28px/1.25 var(--font-display);

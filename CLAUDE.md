@@ -228,10 +228,14 @@ MindCadence 帮助人们通过可信的科学、有温度的写作和富有同�
   配图 simple-lunch.jpg（水彩，车站雨棚下的老人，AI 生成，头图下注明）；分享配图 og/simple-lunch.jpg；音乐 simple-lunch.mp3（denis-pavlov "Cinematic Christmas Piano, Strings & Bells"，Pixabay 424394，调到约 -20 LUFS）；朗读用浏览器。
   已加入 caregivers-articles 目录（04）、articles.html 卡片（中英文）、首页"最近更新"（2026-12-10）；相关文章换上 give-my-time 和 feelings-memory。
   上线：12/9 晚把 simple-lunch 分支合并进 main 并 push（main 若有新提交先检查冲突）。
-- 2026-12-08：资讯简报第 1 卷第 4 期（心灵与人文，2026-12-15，「餐桌旁，留一个位子」/ "A Seat at the Table"）站长确认，草稿在 Claude outputs/newsletter/drafts/issue-04/，12/14 晚用 publish_issue.py 放进网站。
+- 2026-12-08：资讯简报第 1 卷第 4 期（心灵与人文，2026-12-15，「餐桌旁，留一个位子」/ "A Seat at the Table"）站长确认，草稿在 Claude outputs/newsletter/drafts/issue-04/；12/14 晚（提前约两小时，站长同意）用 publish_issue.py 放进网站并 push。邮件活动 "Newsletter Vol.1 No.4 · 2026-12-15"（双语自定义 HTML，同第 3 期样式，插图用 og/newsletter-issue-04.jpg），站长发测试邮件确认后，定时 12/15 美东 8:30 发给 "MindCadence Newsletter" 组（18 人）。
 
 ## 2026-12-09 文末"欢迎来信"（站长定，从 12/10《一顿午饭》开始，每篇新文章都加）
 - 正文最后一段后加 `<p class="letter-invite">…<br><a href="mailto:contact@mindcadence.org">contact@mindcadence.org</a></p>`（styles.css 有样式：上方细线、斜体小字）。
 - 中文："如果这篇文章让你想起了自己的故事，欢迎写信告诉我。"；英文："What did this bring to mind for you? I’d love to hear from you."
 - 浏览器朗读要跳过这一段（朗读脚本里 querySelectorAll 加上 .letter-invite）。
 - 这是代替评论区的尝试，先试一段时间。
+- 2026-12-10：“欢迎来信”下面加了**留言框**（站长要求，读者不必用自己的邮箱）：form.letter-form 提交到 Formspree（同首页联系表单 xojggagy，免费版每月共 50 条），
+  栏目：留言（必填）、称呼和邮箱（选填）；隐藏字段 _subject“来信 · 文章标题 / Letter · Title”、article（页面名）、_gotcha 防机器人；页面底部脚本用 fetch 提交并在页内显示结果。
+  朗读跳过 .letter-form。styles.css 有 .letter-form 样式。新文章用 Claude 的 add_letter_form.py 加（先有 p.letter-invite）。原 mailto 链接保留。
+- 2026-12-10 测试通过（站长手机发送，contact@mindcadence.org 收到）。站长定：**文末只保留留言框**，邀请语下面不再放邮箱链接（p.letter-invite 只有一句话）。
