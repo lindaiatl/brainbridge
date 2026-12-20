@@ -258,3 +258,14 @@ MindCadence 帮助人们通过可信的科学、有温度的写作和富有同�
 - 不放脑电图；每期一张按站长感受画的插图。制作程序、说明和素材在 "Claude outputs/聆听脑韵/"
 - 站长定 2027-01-01 发布。在那之前所有新文件和对 index/articles 的改动都放在 "Claude outputs/聆听脑韵/待发布/"，不在网站里；12/31 晚运行 bash "Claude outputs/聆听脑韵/待发布/publish.sh"（复制页面、加文章总页筛选与卡片、首页精选卡片、首页“最近更新” 2027-01-01），站长再 push
 - 数据：OpenNeuro ds005385（CC0），IfADo Getzmann 教授 2026-12-14 邮件同意非商业使用
+
+## 2026-12-07 健忘文章（12/20 发布，在 came-downstairs 分支上；12/14 站长改放“认识疾病 / 认识阿尔茨海默病”栏目）
+- came-downstairs.html / zh/came-downstairs.html（Forgot Why You Came Downstairs? / 转身就忘，要紧吗？；署名“脑韵团队”/ The MindCadence Team；舌尖现象、Radvansky 2011 门口效应、NIA 与阿尔茨海默病协会的平常健忘 vs 值得留意的信号）。
+  配图 came-downstairs.jpg（AI 生成，ChatGPT，原文件 Reflective Pause by the Staircase.png，头图下注明“插图由 AI 生成”）；分享配图 og/came-downstairs.jpg；
+  音乐 came-downstairs.mp3（music_for_creators《Summer Ocean Waves》，Pixabay 334012，调到约 -20 LUFS）；朗读用浏览器。
+- 12/14 站长定：这篇放在“认识疾病 / Understanding illness”栏目（不是大脑健康）。新建栏目目录页 understanding-articles.html / zh/understanding-articles.html
+  （Understanding Alzheimer's / 认识阿尔茨海默病，01 article.html、02 came-downstairs.html）；首页“认识阿尔茨海默病”卡片和 article.html 的返回链接都指向它；
+  articles.html（中英文）卡片放在 article.html 后面，data-topic="Understanding illness"。原先做的 brain-health-articles 目录页已取消，brain-health 相关链接恢复原样。
+- 首页“最近更新”和音乐清单**留到上线那天再加**：上线时把 came-downstairs 合并进 main，再运行 whats_new.py（came-downstairs.html，2026-12-20，"Understanding illness" "Forgot Why You Came Downstairs?" "认识疾病" "转身就忘，要紧吗？"）。
+- 署名“脑韵团队”的文章，邀请语用“我们”：中文“……欢迎写信告诉我们。”，英文 “… We’d love to hear from you.”（came-downstairs 已加，放在正文最后、参考文献之前）。
+- 2026-12-19 晚：came-downstairs 已合并进 main 上线，首页“最近更新”已加（2026-12-20），音乐清单已加一行。
