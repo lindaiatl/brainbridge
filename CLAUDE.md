@@ -239,3 +239,22 @@ MindCadence 帮助人们通过可信的科学、有温度的写作和富有同�
   栏目：留言（必填）、称呼和邮箱（选填）；隐藏字段 _subject“来信 · 文章标题 / Letter · Title”、article（页面名）、_gotcha 防机器人；页面底部脚本用 fetch 提交并在页内显示结果。
   朗读跳过 .letter-form。styles.css 有 .letter-form 样式。新文章用 Claude 的 add_letter_form.py 加（先有 p.letter-invite）。原 mailto 链接保留。
 - 2026-12-10 测试通过（站长手机发送，contact@mindcadence.org 收到）。站长定：**文末只保留留言框**，邀请语下面不再放邮箱链接（p.letter-invite 只有一句话）。
+- 2026-12-16：资讯简报第 1 卷第 5 期（研究与发现，2027-01-01，「新年值得关注的一项试验」/ "A Trial to Watch in the New Year"，TRAILBLAZER-ALZ 3）站长确认，草稿在 Claude outputs/newsletter/drafts/issue-05/；计划 12/31 晚用 publish_issue.py 放进网站。MailerLite 群发须站长另行同意。
+- 2026-12-16：第 5 期邮件草稿已建好：MailerLite 活动 "Newsletter Vol.1 No.5 · 2027-01-01"（双语自定义 HTML，同第 4 期样式，插图用 og/newsletter-issue-05.jpg，发给 "MindCadence Newsletter" 组），尚未定时；12/31 晚网站上线、站长发测试邮件确认后，再定时 1/1 美东 8:30。已设 12/31 晚 7 点提醒。
+- 2026-12-16：脑韵随笔第三篇 **forgot-who-i-was.html / zh/forgot-who-i-was.html**（The Day I Forgot Who I Was / 那一天，我忘了自己是谁，副题 "A dream that woke me up to the life I already have" / “一个梦，让我看见早已拥有的美好”），12/25 发布。
+  读者来稿，作者 Priji Prasad Jalaja（中英文都署全名，类型“读者来稿 / A reader’s story”）；来源桌面"脑韵文章/12-25-2026-那一天"。文末编者按用 story-divider + p.story-note，链到 feelings-memory.html；文末留言框邀请语用“告诉我们 / We’d love to hear from you”。
+  配图 forgot-who-i-was.jpg（AI 生成，原 morning-embrace.png）；og/forgot-who-i-was.jpg；音乐 forgot-who-i-was.mp3（alex-morgan《Sunrise Yoga Flow》，Pixabay 537475，约 -20 LUFS）；朗读用浏览器。
+  已加 notes-articles 目录（03）与 articles.html 卡片（中英文）；首页"最近更新"上线时再加（whats_new.py，日期 2026-12-25，类型 "MindCadence Notes" / "脑韵随笔"）。
+  改动做成补丁 "Claude outputs/待上线/12-25-forgot-who-i-was/forgot-who-i-was.patch"（云端无法 push 到 GitHub）；上线时在仓库根目录 git apply 该补丁，运行 whats_new.py，再由站长在 GitHub Desktop 提交 push。音乐清单上线时加一行。
+  Priji 的第二篇（1/20，桌面 01-20-2027-Article）同栏目、同格式，署全名。
+- 2026-12-16：脑韵随笔第四篇 **love-remembers.html / zh/love-remembers.html**（Sometimes, Love Remembers What Memory Forgets / 有时候，记忆遗忘的，爱却记得，副题 "When colleagues become family" / “当同事成了家人”），2027-01-20 发布。
+  Priji Prasad Jalaja 第二篇读者来稿（署全名；来源桌面 01-20-2027-Article 的“-修订”稿：英文标题 Remembers、中文“察觉”、去掉“编者按-1”的“-1”；Fernando 为女性，按原文用 she/她）。英文引号已改为弯引号。编者按末尾加一句“这是 Priji 为脑韵写的第二篇文章”并链到 forgot-who-i-was.html（站长 12/16 确认保留）。
+  配图 love-remembers.jpg（AI 生成）；og/love-remembers.jpg；音乐 love-remembers.mp3（et11lx《Warm Light Ambient Piano》，Pixabay 338342，约 -20 LUFS）；朗读用浏览器。notes-articles 目录 04，articles.html 卡片（中英文）。
+  补丁 "Claude outputs/待上线/01-20-love-remembers/love-remembers.patch"，须在 12/25 那篇补丁之后 git apply；上线时再运行 whats_new.py（2027-01-20）、音乐清单加一行。
+
+## 2026-12-16 新栏目「聆听脑韵 · 当脑电波化作旋律」/ Listening to the Mind's Cadence · When Brainwaves Become Melody
+- 栏目页 listening-articles.html / zh/listening-articles.html（栏目介绍为站长定稿的四段文字）；文章卡片 data-topic="Listening"
+- 第一期 listening-spring-garden.html / zh/…（春天花园里的小精灵 / Little Sprites in a Spring Garden）：页面顶部是网页动画（插图 SVG + canvas，小精灵踩着音符跳，音乐 listening-spring-garden.mp3），没有朗读按钮和背景音乐按钮；文末“数据来源”列数据集与 Scientific Data 论文
+- 不放脑电图；每期一张按站长感受画的插图。制作程序、说明和素材在 "Claude outputs/聆听脑韵/"
+- 站长定 2027-01-01 发布。在那之前所有新文件和对 index/articles 的改动都放在 "Claude outputs/聆听脑韵/待发布/"，不在网站里；12/31 晚运行 bash "Claude outputs/聆听脑韵/待发布/publish.sh"（复制页面、加文章总页筛选与卡片、首页精选卡片、首页“最近更新” 2027-01-01），站长再 push
+- 数据：OpenNeuro ds005385（CC0），IfADo Getzmann 教授 2026-12-14 邮件同意非商业使用
