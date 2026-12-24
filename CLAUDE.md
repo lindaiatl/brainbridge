@@ -269,3 +269,4 @@ MindCadence 帮助人们通过可信的科学、有温度的写作和富有同�
 - 首页“最近更新”和音乐清单**留到上线那天再加**：上线时把 came-downstairs 合并进 main，再运行 whats_new.py（came-downstairs.html，2026-12-20，"Understanding illness" "Forgot Why You Came Downstairs?" "认识疾病" "转身就忘，要紧吗？"）。
 - 署名“脑韵团队”的文章，邀请语用“我们”：中文“……欢迎写信告诉我们。”，英文 “… We’d love to hear from you.”（came-downstairs 已加，放在正文最后、参考文献之前）。
 - 2026-12-19 晚：came-downstairs 已合并进 main 上线，首页“最近更新”已加（2026-12-20），音乐清单已加一行。
+- 2026-12-24 晚：forgot-who-i-was 补丁已打上并上线（main），首页“最近更新”已加（2026-12-25），音乐清单已加一行。
