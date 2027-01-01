@@ -271,3 +271,9 @@ MindCadence 帮助人们通过可信的科学、有温度的写作和富有同�
 - 2026-12-19 晚：came-downstairs 已合并进 main 上线，首页“最近更新”已加（2026-12-20），音乐清单已加一行。
 - 2026-12-24 晚：forgot-who-i-was 补丁已打上并上线（main），首页“最近更新”已加（2026-12-25），音乐清单已加一行。
 - 2026-12-31 晚：第 5 期简报（publish_issue.py）和「聆听脑韵」第一期（publish.sh）都已放进网站文件夹，首页“最近更新”前两条为 2027-01-01 的简报第 5 期与《春天花园里的小精灵》；音乐清单已加两行；由站长在 GitHub Desktop 提交 push。
+
+## 2026-12-31 栏目合并（站长定，12/8 讨论过）：首页栏目从 8 个减为 6 个
+- 「大脑健康与衰老 / Brain Health and Aging」并入「轻松读懂神经科学 / Neuroscience Made Simple」：brain-health.html 成为 neuroscience-articles.html 目录第 03 篇，返回链接指向它；首页去掉大脑健康卡片，神经科学卡片简介改写；articles.html 该卡片 data-topic 改为 "Neuroscience"（标签仍写 Brain health），去掉“大脑健康”筛选。
+- 「希望的故事 / Stories of Hope」并入「脑韵随笔 / MindCadence Notes」：hope.html（走过三分钟的路）进入 notes 主目录（第 04 篇）；八篇写妈妈的文章在 notes-articles.html 里成为系列「写给妈妈 / Letters to Mom」（div.story-series#letters-to-mom，styles.css 有 .story-series 样式）。
+  stories-of-hope.html（中英文）改为跳转页 → notes-articles.html#letters-to-mom；九篇文章的返回链接、栏目标签（eyebrow）、全站“相关文章”卡片标签都已改；articles.html 去掉“希望”筛选，卡片归入 MindCadence Notes。
+- 以后脑韵随笔新文章编号接在主目录后面（目前主目录 01–04）；写给妈妈系列新文章加在系列目录里。
